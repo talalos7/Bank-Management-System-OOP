@@ -1,0 +1,63 @@
+﻿  #1 - BankClient - Find Client.cpp
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(60,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(197,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(328,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(376,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsUser.h(205,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+      D:\Road Map - My Files\Course 11 - OOP Aplications\(17,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(206,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+      D:\Road Map - My Files\Course 11 - OOP Aplications\(152,12):
+      see declaration of 'clsBankClient::stTransferLogRecord'
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(162,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(163,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(164,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(420,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(432,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsTransferScreen.h(86,39): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsManageUsersScreen.h(60,15): warning C4129: 'F': unrecognized character escape sequence
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsCurrency.h(28,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(376,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(436,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsUser.h(355,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  #1 - BankClient - Find Client.vcxproj -> D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\x64\Debug\#1 - BankClient.exe

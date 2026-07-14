@@ -1,0 +1,23 @@
+﻿  #1 - BankClient - Find Client.cpp
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(60,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(197,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(328,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsString.h(376,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\clsBankClient.h(563,53): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '../#1%20-%20BankClient%20-%20Find%20Client/#1%20-%20BankClient%20-%20Find%20Client.cpp')
+  
+  #1 - BankClient - Find Client.vcxproj -> D:\Road Map - My Files\Course 11 - OOP Aplications\#1 - BankClient - Find Client\x64\Debug\#1 - BankClient - Find Client.exe
